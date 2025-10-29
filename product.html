@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Details</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    /* Navbar */
+    .navbar {
+      background: #222;
+      color: white;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .navbar a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .navbar a:hover { color: #ddd; }
+
+    /* Product section */
+    .product-wrapper {
+      flex: 1; /* push footer down */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+    }
+    .product {
+      display: flex;
+      max-width: 900px;
+      width: 100%;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .product img {
+      width: 50%;
+      object-fit: cover;
+    }
+    .details {
+      padding: 30px;
+      flex: 1;
+    }
+    .details h1 { margin-top: 0; font-size: 28px; }
+    .details p { font-size: 18px; margin: 12px 0; }
+    .details a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 16px;
+      background: #007bff;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .details a:hover { background: #0056b3; }
+
+    /* Footer */
+    .footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo">🛒 My Shop</div>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="product.html">Product</a>
+    </div>
+  </div>
+
+  <!-- Product Section -->
+  <div class="product-wrapper">
+    <div class="product">
+      <img src="product1.jpg" alt="Product">
+      <div class="details">
+        <h1>Product 1</h1>
+        <p><strong>Price:</strong> ₹1,500</p>
+        <p>This is a sample description for Product 1. It is high quality and affordable.</p>
+        <p>✔ Free delivery across India</p>
+        <p>✔ 7-day return policy</p>
+        <a href="index.html">⬅ Back to Home</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>&copy; 2025 My Shop | Made with ❤️ in India</p>
+  </div>
+</body>
+</html>

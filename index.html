@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Shop - Home</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    /* Navbar */
+    .navbar {
+      background: #222;
+      color: white;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .navbar a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .navbar a:hover { color: #ddd; }
+
+    /* Jumbotron */
+    .jumbotron {
+      background: linear-gradient(120deg, #007bff, #00c6ff);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .jumbotron h1 { margin: 0; font-size: 48px; }
+    .jumbotron p { font-size: 20px; }
+
+    /* Product cards */
+    .container {
+      flex: 1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+      padding: 30px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      width: 280px;  /* bigger card */
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+    .card:hover { transform: scale(1.05); }
+    .card img { width: 100%; height: 200px; object-fit: cover; }
+    .card h3 { margin: 12px 0; font-size: 20px; }
+    .card p { margin: 6px 0; font-size: 18px; color: #444; }
+    .card a {
+      display: inline-block;
+      margin: 12px;
+      padding: 10px 14px;
+      background: #007bff;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .card a:hover { background: #0056b3; }
+
+    /* Footer */
+    .footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo">🛒 My Shop</div>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="product.html">Product</a>
+    </div>
+  </div>
+
+  <!-- Jumbotron -->
+  <div class="jumbotron">
+    <h1>Welcome to My Shop</h1>
+    <p>Best deals on amazing products in India 🇮🇳</p>
+  </div>
+
+  <!-- Product Cards -->
+  <div class="container">
+    <div class="card">
+      <img src="product1.jpg" alt="Product 1">
+      <h3>Product 1</h3>
+      <p>₹1,500</p>
+      <a href="product.html">View</a>
+    </div>
+
+    <div class="card">
+      <img src="product2.jpg" alt="Product 2">
+      <h3>Product 2</h3>
+      <p>₹2,000</p>
+      <a href="product.html">View</a>
+    </div>
+
+    <div class="card">
+      <img src="product3.jpg" alt="Product 3">
+      <h3>Product 3</h3>
+      <p>₹1,800</p>
+      <a href="product.html">View</a>
+    </div>
+
+    <div class="card">
+      <img src="product4.jpg" alt="Product 4">
+      <h3>Product 4</h3>
+      <p>₹3,200</p>
+      <a href="product.html">View</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>&copy; 2025 My Shop | Made with ❤️ in India</p>
+  </div>
+</body>
+</html>
